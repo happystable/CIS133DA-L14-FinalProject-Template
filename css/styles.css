@@ -141,3 +141,18 @@ th {
 td {
     background-color: #ffffff;
 }
+
+/* Form styling */
+fieldset {
+    padding: 1rem;
+    border: 1px solid #64748b;
+    background-color: #ffffff;
+}
+
+legend {
+    font-weight: bold;
+}
+
+input[type="checkbox"] {
+    margin-right: 0.5rem;
+}

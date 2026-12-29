@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Find online safety tips and reporting resources.">
+    <title>CyberAware | Resources</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <!-- Header and navigation -->
+    <header>
+        <a href="index.html"><img src="images/logo.svg" alt="CyberAware home" width="52" height="52"></a>
+        <p>CyberAware Security Practices</p>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="threats.html">Online Threats</a></li>
+                <li><a href="safety.html">Digital Safety</a></li>
+                <li><a href="resources.html" aria-current="page">Resources</a></li>
+                <li><a href="policy.html">Site Policy</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main page content -->
+    <main>
+        <h1>Resources</h1>
+        <p>A good place to start is by keeping your devices up to date, enabling multifactor authentication, and checking your account security settings. If you come across a scam, you can report it to the Federal Trade Commission at ReportFraud.ftc.gov. You can also visit CISA.gov for more information and helpful tips on how to stay safe online.</p>
+
+        <section>
+            <h2>Trusted resources</h2>
+            <p><a href="https://reportfraud.ftc.gov/">FTC: Report fraud</a></p>
+            <p><a href="https://www.cisa.gov/secure-our-world">CISA: Secure Our World</a></p>
+        </section>
+
+        <!-- Interactive safety checklist -->
+        <section>
+            <h2>Online safety checklist</h2>
+            <p>Check off the safety habits you currently practice to see how well you are protecting yourself online.</p>
+
+            <form id="safety-form">
+                <fieldset>
+                    <legend>Account and device safety</legend>
+
+                    <p><label><input type="checkbox" name="habit" value="updates"> My devices are up to date.</label></p>
+
+                    <p><label><input type="checkbox" name="habit" value="passwords"> I use unique passwords for my accounts.</label></p>
+
+                    <p><label><input type="checkbox" name="habit" value="mfa"> I use multifactor authentication.</label></p>
+
+                    <p><label><input type="checkbox" name="habit" value="links"> I verify suspicious links and messages.</label></p>
+
+                    <p><label><input type="checkbox" name="habit" value="privacy"> I protect my personal information.</label></p>
+
+                    <button type="submit">Check my results</button>
+                </fieldset>
+            </form>
+
+            <p id="checklist-result" role="status"></p>
+        </section>
+    </main>
+
+    <!-- Site footer -->
+    <footer>
+        <p>CyberAware | Jacob Stiles | CIS133DA</p>
+        <p><a href="policy.html">Site policy and graphic credits</a></p>
+    </footer>
+</body>
+</html>
