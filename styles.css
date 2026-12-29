@@ -113,3 +113,31 @@ button {
         padding: 2rem;
     }
 }
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+}
+
+caption {
+    font-weight: bold;
+    padding: 0.5rem;
+}
+
+th, td {
+    border: 1px solid #64748b;
+    padding: 0.5rem;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+th {
+    background-color: #0f172a;
+    color: #ffffff;
+}
+
+td {
+    background-color: #ffffff;
+}
