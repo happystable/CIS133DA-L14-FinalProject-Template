@@ -1,0 +1,115 @@
+/* General styling and mobile layout */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #0f172a;
+    background-color: #f1f5f9;
+}
+
+/* Header and navigation */
+header {
+    padding: 1.25rem;
+    color: #ffffff;
+    background: #0f172a url("../images/background.svg") repeat;
+}
+
+header p {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    padding: 0.5rem;
+    color: #ffffff;
+}
+
+/* Main content */
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.25rem;
+}
+
+h1, h2 {
+    line-height: 1.2;
+}
+
+a {
+    color: #115e59;
+}
+
+/* Visible keyboard focus for accessibility */
+a:focus-visible, button:focus-visible, input:focus-visible {
+    outline: 3px solid #b45309;
+    outline-offset: 3px;
+}
+
+header a:focus-visible, footer a:focus-visible {
+    outline-color: #fbbf24;
+}
+
+/* Images */
+figure {
+    margin: 1.5rem 0;
+}
+
+figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+figcaption {
+    font-size: 0.875rem;
+}
+
+/* Footer */
+footer {
+    padding: 1.25rem;
+    background-color: #0f172a;
+    color: #ffffff;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+button {
+    font: inherit;
+    padding: 0.5rem 1rem;
+    background: #115e59;
+    color: #ffffff;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Desktop layout */
+@media screen and (min-width: 768px) {
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    main {
+        padding: 2rem;
+    }
+
+    header {
+        padding: 2rem;
+    }
+}
